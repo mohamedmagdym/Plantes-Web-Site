@@ -1,0 +1,13 @@
+{
+  "name": "my-project",
+  "version": "1.0.0",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.12",
+    "tailwindcss": "^4.1.12"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
+    "preview": "vite preview"
+  }
+}
